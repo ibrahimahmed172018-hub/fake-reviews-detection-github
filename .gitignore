@@ -1,0 +1,22 @@
+# Dataset (download from Kaggle — see README)
+fake reviews dataset.csv
+*.csv
+
+# Saved models
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
